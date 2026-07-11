@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local environment secrets
+.env
+.env
+data/chroma/
+data/chroma_smoke/
+docs/*
+!docs/entry_guard.md
+runs/
+reports/*
+!reports/README.md
+
+# Logs
+*.log
+*.vscode
